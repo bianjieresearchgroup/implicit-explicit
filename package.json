@@ -9,9 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "@types/three": "^0.182.0",
+    "compromise": "^14.14.5",
+    "leva": "^0.10.1",
     "next": "16.1.0",
+    "r3f-forcegraph": "^1.1.1",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-force-graph-3d": "^1.29.0",
+    "three": "^0.182.0",
+    "three-spritetext": "^1.10.0",
+    "tunnel-rat": "^0.1.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

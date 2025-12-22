@@ -42,6 +42,10 @@ const Experience = () => {
 
   const { text } = useTextContext();
 
+  /*.
+  EVERYTHING IN THE USEMEMO IS RELATED TO CREATING THE DATA 
+  */
+
   const gData = useMemo<GraphData>(() => {
     const raw = text.trim();
 
